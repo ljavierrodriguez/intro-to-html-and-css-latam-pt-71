@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('./variables.css');
+@import url('./menu.css');
+@import url('./header.css');
+@import url('./footer.css');
+
+/*  */
+
+/* 
+
+selector {
+    propiedad: valor;
+}
+
+Unidades Relativas
+
+rem
+em
+%
+vh/vw
+
+*/
+
+/* 
+especificidad: (id,clase,element)
+selector {
+    propiedad: valor;
+}
+
+
+*/
+
+html {
+    font-size: 16px;
+    font-family: 'Roboto';
+}
+
+body {
+    margin: 0;
+}
+
+.titulo {
+    font-size: 2em;
+}
+
+/* Selector Descendiente */
+section#home #menu{
+    width: 100%;
+    height: 100vh;
+    background-color: var(--primary-color);
+}
+
+#menu{
+    width: 100%;
+    height: 100vh;
+    background-color: var(--secondary-color);
+}
+
+/* Selector Hijo */
+section#home > #menu {
+    width: 50%;
+    height: 50vh;
+    background-color: var(--primary-color);
+}
+
+
+.card {}
+.card .card-header {}
+.card .card-footer {}
+
+li {
+
+}
+
+ul li {
+
+}
+
+ol li {
+
+}
